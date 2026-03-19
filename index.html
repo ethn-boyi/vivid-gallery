@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivid Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="logo">Vivid<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#gallery" class="active">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Photography & Art</span>
+      <h1>Capture the <span class="grad">Vivid</span><br />Moments</h1>
+      <p>A curated collection of stunning photography across nature, urban, and abstract themes.</p>
+      <a href="#gallery" class="btn-primary">Explore Gallery</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Photos</span></div>
+      <div class="stat"><span class="stat-num">4</span><span class="stat-label">Categories</span></div>
+      <div class="stat"><span class="stat-num">5k</span><span class="stat-label">Views</span></div>
+    </div>
+  </header>
+
+  <!-- ── FILTER ── -->
+  <section class="filter-section" id="gallery">
+    <div class="filter-wrap">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="urban">Urban</button>
+      <button class="filter-btn" data-filter="abstract">Abstract</button>
+      <button class="filter-btn" data-filter="people">People</button>
+    </div>
+  </section>
+
+  <!-- ── GALLERY GRID ── -->
+  <main class="gallery-section">
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="gallery-item large" data-category="nature">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80" alt="Forest Canopy" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Nature</span>
+          <h3>Forest Canopy</h3>
+          <p>Morning light through ancient trees</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="urban">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80" alt="City Lights" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Urban</span>
+          <h3>City Lights</h3>
+          <p>Neon reflections at midnight</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="abstract">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=600&q=80" alt="Crimson Flow" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Abstract</span>
+          <h3>Crimson Flow</h3>
+          <p>Motion captured in color</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="people">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80" alt="Silent Portrait" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">People</span>
+          <h3>Silent Portrait</h3>
+          <p>Expression beyond words</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item tall" data-category="nature">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=80" alt="Ocean Depth" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Nature</span>
+          <h3>Ocean Depth</h3>
+          <p>Where the water meets the sky</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="urban">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?w=600&q=80" alt="Rooftop Dreams" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Urban</span>
+          <h3>Rooftop Dreams</h3>
+          <p>The city from above</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item large" data-category="abstract">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=800&q=80" alt="Emerald Dreams" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Abstract</span>
+          <h3>Emerald Dreams</h3>
+          <p>Light refracting through glass</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="people">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80" alt="Golden Hour" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">People</span>
+          <h3>Golden Hour</h3>
+          <p>Friends in the fading light</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="nature">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?w=600&q=80" alt="Blossom" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Nature</span>
+          <h3>Blossom</h3>
+          <p>Spring in full bloom</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="urban">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80" alt="Bridge at Dawn" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Urban</span>
+          <h3>Bridge at Dawn</h3>
+          <p>Steel and mist at sunrise</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item" data-category="abstract">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Prism Break" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">Abstract</span>
+          <h3>Prism Break</h3>
+          <p>Color beyond the spectrum</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+      <div class="gallery-item tall" data-category="people">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=600&q=80" alt="In Motion" />
+        </div>
+        <div class="item-info">
+          <span class="item-cat">People</span>
+          <h3>In Motion</h3>
+          <p>Dance captured mid-air</p>
+        </div>
+        <div class="item-overlay"><button class="view-btn">View Photo</button></div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ── LIGHTBOX ── -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <span class="logo">Vivid<span>.</span></span>
+      <p>© 2025 Vivid Gallery. Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
